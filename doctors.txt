@@ -1,0 +1,3 @@
+doctors count
+  ent:10
+  cardiology: 5
